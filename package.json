@@ -16,6 +16,10 @@
   ],
   "author": "Robert Balch II",
   "license": "Elastic-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RSBalchII/tag-walker.git"
+  },
   "peerDependencies": {
     "@electric-sql/pglite": "^0.2.0"
   },
