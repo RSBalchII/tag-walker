@@ -1,0 +1,32 @@
+{
+  "name": "@rbalchii/tag-walker",
+  "version": "1.0.0",
+  "description": "Graph-based semantic retrieval without embeddings - replaces vector DBs",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "keywords": [
+    "rag",
+    "retrieval",
+    "search",
+    "semantic",
+    "fts",
+    "graph",
+    "no-gpu",
+    "local"
+  ],
+  "author": "Robert Balch II",
+  "license": "Elastic-2.0",
+  "peerDependencies": {
+    "@electric-sql/pglite": "^0.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.32",
+    "ts-node": "^10.0.0",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
